@@ -1,14 +1,13 @@
 {% set name = "linear_operator" %}
-{% set version = "0.6.1" %}
-{% set python_min = "3.10" %}
+{% set version = "0.6.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 3fba49a8080d16f822a5d870f462279cd6afbcf4ed670f4511b38fad96f61831
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 26bf97aa1f5c7b1fa79583a51673fa25e721edcb76574b54ce08c4c3af56aca5
 
 build:
   noarch: python
